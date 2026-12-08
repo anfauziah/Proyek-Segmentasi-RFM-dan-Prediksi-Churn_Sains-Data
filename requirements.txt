@@ -1,0 +1,14 @@
+# Dependencies used by 01_Data_EDA.ipynb and 02_Modeling_Churn.ipynb
+# Install with: python -m pip install -r requirements.txt
+
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+xgboost
+shap
+joblib
+openpyxl
+jupyter
